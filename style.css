@@ -1,0 +1,165 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: rgba(241, 241, 241, 0.9);
+}
+
+/* HEADER */
+header {
+    background-color: rgba(223, 104, 13, 0.9);
+    color: white;
+    text-align: center;
+    padding: 1rem 0;
+}
+
+/* BANNER */
+.banner {
+    background-image: url('banner2.png');
+    background-size: cover;
+    background-position: center;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+}
+
+.banner-content {
+    width: 80%;
+}
+
+.banner h1 {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+
+.banner p {
+    font-size: 1.5rem;
+}
+
+/* NAV */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0.3rem;
+    padding: 0.4rem 0.8rem;
+    border-radius: 6px;
+    background-color: rgb(53, 14, 208);
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: rgba(37, 0, 100, 0.9);
+}
+
+/* MAIN */
+main {
+    width: 80%;
+    margin: 2rem auto;
+}
+
+/* GRID DE PRODUTOS */
+#lanches, #bebidas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+}
+
+/* CARD PRODUTO */
+.item {
+    background-color: white;
+    border-radius: 10px;
+    padding: 1rem;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.item:hover {
+    transform: scale(1.03);
+}
+
+.item img {
+    max-width: 100%;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+/* PREÇO */
+.preco {
+    font-weight: bold;
+    color: rgb(223, 104, 13);
+    margin-bottom: 1rem;
+    display: block;
+}
+
+/* BOTÃO */
+.adicionar {
+    background-color: salmon;
+    color: white;
+    border: none;
+    padding: 0.6rem 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.adicionar:hover {
+    background-color: rgb(255, 99, 71);
+}
+
+/* PEDIDOS */
+#pedidos {
+    background-color: thistle;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-top: 2rem;
+}
+
+#lista-pedidos {
+    list-style: none;
+    padding: 0;
+}
+
+/* FINALIZAR */
+#finalizar-pedido {
+    background-color: saddlebrown;
+    border: none;
+    color: white;
+    padding: 0.6rem 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* CONTATO */
+#contato {
+    text-align: center;
+    margin-top: 2rem;
+}
+
+#contato a {
+    background-color: rgba(223, 104, 13, 0.9);
+    color: white;
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    text-decoration: none;
+    margin: 0.5rem;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 1rem 0;
+    background-color: rgb(27, 26, 26);
+    color: #fff;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+    main {
+        width: 95%;
+    }
+}
